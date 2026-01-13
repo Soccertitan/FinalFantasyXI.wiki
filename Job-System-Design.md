@@ -1,0 +1,1 @@
+Need to fill this out with how the game applies the job stats.
