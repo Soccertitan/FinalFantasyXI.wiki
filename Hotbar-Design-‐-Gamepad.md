@@ -1,0 +1,3 @@
+The design is modeled after FFXIV implementation of the gamepad controls.
+
+Specifically, only allowing 3 different sets for the Actionbar. Which uses index 1 as the minimum the player can configure. Index 0 is reserved for gameplay events that might need to modify the actions of the hero temporarily. This is visible in the IAL_Hotbar_CycleSet class. As the player can freely switch between the sets when the current set index is not equal to zero.
